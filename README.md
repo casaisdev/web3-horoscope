@@ -62,7 +62,7 @@ yarn install
 Create a `.env` file at the root of the project and add your WalletConnect Cloud Project ID:
 
 ```env
-REACT_APP_WALLETCONNECT_PROJECT_ID=your_project_id_here
+VITE_WALLETCONNECT_PROJECT_ID=your_project_id_here
 ```
 
 > 🧩 You can get a free project ID by creating a project at [WalletConnect Cloud](https://cloud.walletconnect.com).
