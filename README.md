@@ -27,7 +27,7 @@
 
 ## 🚀 Live Demo
 
-👉 [**Try the Horoscope dApp →**](https://web3-horoscope.casaislabs.com/)
+👉 [**Try the Horoscope dApp →**](https://web3-horoscope.martincasais.com/)
 
 ---
 
@@ -47,7 +47,7 @@
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/casaislabs/web3-horoscope.git
+git clone https://github.com/casaisdev/web3-horoscope.git
 cd web3-horoscope
 ```
 
